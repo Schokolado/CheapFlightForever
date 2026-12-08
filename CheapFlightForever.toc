@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: CheapFlight Forever
+## Notes: Finds the cheapest multi-stop flight path route at the Flight Master and shows where to stop and switch.
+## Author: Avoccardo
+## Version: 1.1.1
+## SavedVariables: CheapFlightForeverDB
+## SavedVariablesPerCharacter: CheapFlightForeverCharDB
+
+Core.lua
+BaselineData.lua
+Graph.lua
+UI.lua
